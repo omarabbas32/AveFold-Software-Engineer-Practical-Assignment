@@ -9,3 +9,7 @@ Open `index.html` in a browser. No setup is required.
 ![Email copy confirmation](./copying-email.PNG)
 
 ![Light and dark theme toggle](./light-dark%20toggle%20workingwell.PNG)
+
+## Assignment prompt
+
+![Screenshot of the assignment prompt](./screenshot.jpg)
